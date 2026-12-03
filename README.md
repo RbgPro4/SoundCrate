@@ -20,6 +20,7 @@
 
 - 🎵 **Local or streamed:** open a music folder (each subfolder becomes a library, and an `.m3u8` inside sets the track order) or connect to your own SoundCrate server.
 - 📶 **Offline login:** songs cached on disk keep playing when the server is off.
+- 🛜 **Phone Access:** Host the app on your phone and listen all your songs on the go.
 - 🎚️ **Sound:** 8 or 15-band equalizer with saved presets, crossfade, fade in/out, volume normalization and output device selection.
 - 🏷️ **Hi-res aware:** reads ID3, FLAC, MP4 and WAV tags and cover art, with colour-coded quality badges by sample rate and bit depth.
 - ⚡ **Built for huge libraries:** preloads neighbouring songs, caches in RAM or on disk, and plays multi-GB files from a disk cache with seeking.
